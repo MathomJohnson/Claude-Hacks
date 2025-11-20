@@ -18,10 +18,17 @@ This repository contains a demo-quality prototype designed for speed and clarity
 
 ### System Capabilities
 
-- Scrape event pages using the **Bright Data MCP server**
+- Scrape the internet for UW-Madison events using **Claude API**
+- Your main scraping resource is: https://today.wisc.edu/
 - Extract structured event data using the **Claude API**
 - Categorize events using the **Claude API**
 - Store events in a lightweight in-memory or SQLite store
+
+---
+
+## Environment Configuration
+
+The Anthropic API key is stored in `.env` file as `ANTHROPIC_API_KEY`. The backend should load this from environment variables.
 
 ---
 
@@ -52,17 +59,11 @@ POST /api/events/categorize
 ### Claude API
 
 **Used for:**
+- Web search for event websites
 - Event extraction from scraped HTML/text
 - Event categorization into predefined categories
 - Optional URL discovery for event sources
 
-### Bright Data MCP
-
-**Used to:**
-- Fetch HTML content from event pages
-- Provide raw page text for Claude extraction
-
----
 
 ## Event Data Model
 
@@ -81,7 +82,6 @@ POST /api/events/categorize
     "lng": "number|null"
   },
   "source_url": "string",
-  "scraped_at": "string"
 }
 ```
 

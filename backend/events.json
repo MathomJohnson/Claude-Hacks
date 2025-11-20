@@ -1,0 +1,317 @@
+[
+  {
+    "id": "evt_1763605819530_2x9l6nbmo",
+    "title": "Badger Welcome Week: Student Organization Fair",
+    "description": "Meet representatives from over 900 registered student organizations. Find your community and get involved on campus!",
+    "start_time": "2025-11-22T02:30:19.528Z",
+    "end_time": "2025-11-22T05:30:19.528Z",
+    "category": "social",
+    "location": {
+      "name": "Memorial Union",
+      "address": "800 Langdon St, Madison, WI 53706",
+      "lat": 43.0766,
+      "lng": -89.3991
+    },
+    "source_url": "https://today.wisc.edu/"
+  },
+  {
+    "id": "evt_1763605819530_lcuo22dq0",
+    "title": "Physics Colloquium: Quantum Computing Advances",
+    "description": "Dr. Sarah Chen presents recent breakthroughs in quantum error correction and their implications for practical quantum computers.",
+    "start_time": "2025-11-25T02:30:19.528Z",
+    "end_time": "2025-11-25T03:30:19.528Z",
+    "category": "academic",
+    "location": {
+      "name": "Chamberlin Hall",
+      "address": "1150 University Ave, Madison, WI 53706",
+      "lat": 43.0747,
+      "lng": -89.4059
+    },
+    "source_url": "https://today.wisc.edu/"
+  },
+  {
+    "id": "evt_1763605819530_na7hgnaam",
+    "title": "Art Exhibition Opening: Wisconsin Landscapes",
+    "description": "Opening reception for a new exhibition featuring contemporary interpretations of Wisconsin's natural beauty by regional artists.",
+    "start_time": "2025-11-23T02:30:19.528Z",
+    "end_time": "2025-11-23T04:30:19.528Z",
+    "category": "arts",
+    "location": {
+      "name": "Chazen Museum of Art",
+      "address": "750 University Ave, Madison, WI 53706",
+      "lat": 43.0757,
+      "lng": -89.4009
+    },
+    "source_url": "https://today.wisc.edu/"
+  },
+  {
+    "id": "evt_1763605819600_nkv6j1dq8",
+    "title": "Open Mic Night at Der Rathskeller",
+    "description": "Showcase your talents! Poetry, music, comedy - all welcome. Sign up starts at 7pm.",
+    "start_time": "2025-11-21T02:30:19.600Z",
+    "end_time": "2025-11-21T05:30:19.600Z",
+    "category": "arts",
+    "location": {
+      "name": "Memorial Union - Der Rathskeller",
+      "address": "800 Langdon St, Madison, WI 53706",
+      "lat": 43.0766,
+      "lng": -89.3991
+    },
+    "source_url": "https://union.wisc.edu/events-and-activities"
+  },
+  {
+    "id": "evt_1763605819600_gziqz1iov",
+    "title": "Farmers Market at Union South",
+    "description": "Fresh local produce, baked goods, and artisan crafts from Wisconsin farmers and makers.",
+    "start_time": "2025-11-24T02:30:19.600Z",
+    "end_time": "2025-11-24T06:30:19.600Z",
+    "category": "arts",
+    "location": {
+      "name": "Union South",
+      "address": "1308 W Dayton St, Madison, WI 53715",
+      "lat": 43.0731,
+      "lng": -89.4012
+    },
+    "source_url": "https://union.wisc.edu/events-and-activities"
+  },
+  {
+    "id": "evt_1763605819843_t4azr0qp8",
+    "title": "Wisconsin Badgers vs Michigan - Football",
+    "description": "Big Ten showdown! Come support the Badgers as they take on Michigan at Camp Randall Stadium.",
+    "start_time": "2025-11-27T02:30:19.843Z",
+    "end_time": "2025-11-27T05:30:19.843Z",
+    "category": "sports",
+    "location": {
+      "name": "Camp Randall Stadium",
+      "address": "1440 Monroe St, Madison, WI 53711",
+      "lat": 43.0701,
+      "lng": -89.4124
+    },
+    "source_url": "https://uwbadgers.com/"
+  },
+  {
+    "id": "evt_1763605819843_nx4jyfduj",
+    "title": "Women's Basketball: Badgers vs Iowa",
+    "description": "Watch the Badgers women's basketball team compete in this exciting Big Ten matchup.",
+    "start_time": "2025-11-26T02:30:19.843Z",
+    "end_time": "2025-11-26T04:30:19.843Z",
+    "category": "sports",
+    "location": {
+      "name": "Kohl Center",
+      "address": "601 W Dayton St, Madison, WI 53715",
+      "lat": 43.0706,
+      "lng": -89.4001
+    },
+    "source_url": "https://uwbadgers.com/"
+  },
+  {
+    "id": "evt_1763605863152_t4aq9cu12",
+    "title": "Badger Welcome Week: Student Organization Fair",
+    "description": "Meet representatives from over 900 registered student organizations. Find your community and get involved on campus!",
+    "start_time": "2025-11-22T02:31:03.152Z",
+    "end_time": "2025-11-22T05:31:03.152Z",
+    "category": "social",
+    "location": {
+      "name": "Memorial Union",
+      "address": "800 Langdon St, Madison, WI 53706",
+      "lat": 43.0766,
+      "lng": -89.3991
+    },
+    "source_url": "https://today.wisc.edu/"
+  },
+  {
+    "id": "evt_1763605863152_fqzdzewrc",
+    "title": "Physics Colloquium: Quantum Computing Advances",
+    "description": "Dr. Sarah Chen presents recent breakthroughs in quantum error correction and their implications for practical quantum computers.",
+    "start_time": "2025-11-25T02:31:03.152Z",
+    "end_time": "2025-11-25T03:31:03.152Z",
+    "category": "academic",
+    "location": {
+      "name": "Chamberlin Hall",
+      "address": "1150 University Ave, Madison, WI 53706",
+      "lat": 43.0747,
+      "lng": -89.4059
+    },
+    "source_url": "https://today.wisc.edu/"
+  },
+  {
+    "id": "evt_1763605863152_xz7vvlf2j",
+    "title": "Art Exhibition Opening: Wisconsin Landscapes",
+    "description": "Opening reception for a new exhibition featuring contemporary interpretations of Wisconsin's natural beauty by regional artists.",
+    "start_time": "2025-11-23T02:31:03.152Z",
+    "end_time": "2025-11-23T04:31:03.152Z",
+    "category": "arts",
+    "location": {
+      "name": "Chazen Museum of Art",
+      "address": "750 University Ave, Madison, WI 53706",
+      "lat": 43.0757,
+      "lng": -89.4009
+    },
+    "source_url": "https://today.wisc.edu/"
+  },
+  {
+    "id": "evt_1763605863275_x12izlcvx",
+    "title": "Open Mic Night at Der Rathskeller",
+    "description": "Showcase your talents! Poetry, music, comedy - all welcome. Sign up starts at 7pm.",
+    "start_time": "2025-11-21T02:31:03.275Z",
+    "end_time": "2025-11-21T05:31:03.275Z",
+    "category": "arts",
+    "location": {
+      "name": "Memorial Union - Der Rathskeller",
+      "address": "800 Langdon St, Madison, WI 53706",
+      "lat": 43.0766,
+      "lng": -89.3991
+    },
+    "source_url": "https://union.wisc.edu/events-and-activities"
+  },
+  {
+    "id": "evt_1763605863275_rdk3l71b5",
+    "title": "Farmers Market at Union South",
+    "description": "Fresh local produce, baked goods, and artisan crafts from Wisconsin farmers and makers.",
+    "start_time": "2025-11-24T02:31:03.275Z",
+    "end_time": "2025-11-24T06:31:03.275Z",
+    "category": "arts",
+    "location": {
+      "name": "Union South",
+      "address": "1308 W Dayton St, Madison, WI 53715",
+      "lat": 43.0731,
+      "lng": -89.4012
+    },
+    "source_url": "https://union.wisc.edu/events-and-activities"
+  },
+  {
+    "id": "evt_1763605863638_c9s8gufa7",
+    "title": "Wisconsin Badgers vs Michigan - Football",
+    "description": "Big Ten showdown! Come support the Badgers as they take on Michigan at Camp Randall Stadium.",
+    "start_time": "2025-11-27T02:31:03.638Z",
+    "end_time": "2025-11-27T05:31:03.638Z",
+    "category": "sports",
+    "location": {
+      "name": "Camp Randall Stadium",
+      "address": "1440 Monroe St, Madison, WI 53711",
+      "lat": 43.0701,
+      "lng": -89.4124
+    },
+    "source_url": "https://uwbadgers.com/"
+  },
+  {
+    "id": "evt_1763605863639_lvvpa13o4",
+    "title": "Women's Basketball: Badgers vs Iowa",
+    "description": "Watch the Badgers women's basketball team compete in this exciting Big Ten matchup.",
+    "start_time": "2025-11-26T02:31:03.638Z",
+    "end_time": "2025-11-26T04:31:03.638Z",
+    "category": "sports",
+    "location": {
+      "name": "Kohl Center",
+      "address": "601 W Dayton St, Madison, WI 53715",
+      "lat": 43.0706,
+      "lng": -89.4001
+    },
+    "source_url": "https://uwbadgers.com/"
+  },
+  {
+    "id": "evt_1763606607481_sfoiqyu71",
+    "title": "Badger Welcome Week: Student Organization Fair",
+    "description": "Meet representatives from over 900 registered student organizations. Find your community and get involved on campus!",
+    "start_time": "2025-11-22T02:43:27.477Z",
+    "end_time": "2025-11-22T05:43:27.477Z",
+    "category": "social",
+    "location": {
+      "name": "Memorial Union",
+      "address": "800 Langdon St, Madison, WI 53706",
+      "lat": 43.0766,
+      "lng": -89.3991
+    },
+    "source_url": "https://today.wisc.edu/"
+  },
+  {
+    "id": "evt_1763606607481_2tx011k0w",
+    "title": "Physics Colloquium: Quantum Computing Advances",
+    "description": "Dr. Sarah Chen presents recent breakthroughs in quantum error correction and their implications for practical quantum computers.",
+    "start_time": "2025-11-25T02:43:27.477Z",
+    "end_time": "2025-11-25T03:43:27.477Z",
+    "category": "academic",
+    "location": {
+      "name": "Chamberlin Hall",
+      "address": "1150 University Ave, Madison, WI 53706",
+      "lat": 43.0747,
+      "lng": -89.4059
+    },
+    "source_url": "https://today.wisc.edu/"
+  },
+  {
+    "id": "evt_1763606607481_6fo9u2lnn",
+    "title": "Art Exhibition Opening: Wisconsin Landscapes",
+    "description": "Opening reception for a new exhibition featuring contemporary interpretations of Wisconsin's natural beauty by regional artists.",
+    "start_time": "2025-11-23T02:43:27.477Z",
+    "end_time": "2025-11-23T04:43:27.477Z",
+    "category": "arts",
+    "location": {
+      "name": "Chazen Museum of Art",
+      "address": "750 University Ave, Madison, WI 53706",
+      "lat": 43.0757,
+      "lng": -89.4009
+    },
+    "source_url": "https://today.wisc.edu/"
+  },
+  {
+    "id": "evt_1763606607557_bngu14tgd",
+    "title": "Open Mic Night at Der Rathskeller",
+    "description": "Showcase your talents! Poetry, music, comedy - all welcome. Sign up starts at 7pm.",
+    "start_time": "2025-11-21T02:43:27.557Z",
+    "end_time": "2025-11-21T05:43:27.557Z",
+    "category": "arts",
+    "location": {
+      "name": "Memorial Union - Der Rathskeller",
+      "address": "800 Langdon St, Madison, WI 53706",
+      "lat": 43.0766,
+      "lng": -89.3991
+    },
+    "source_url": "https://union.wisc.edu/events-and-activities"
+  },
+  {
+    "id": "evt_1763606607557_2n25mybqi",
+    "title": "Farmers Market at Union South",
+    "description": "Fresh local produce, baked goods, and artisan crafts from Wisconsin farmers and makers.",
+    "start_time": "2025-11-24T02:43:27.557Z",
+    "end_time": "2025-11-24T06:43:27.557Z",
+    "category": "arts",
+    "location": {
+      "name": "Union South",
+      "address": "1308 W Dayton St, Madison, WI 53715",
+      "lat": 43.0731,
+      "lng": -89.4012
+    },
+    "source_url": "https://union.wisc.edu/events-and-activities"
+  },
+  {
+    "id": "evt_1763606607803_jrk8gxk4d",
+    "title": "Wisconsin Badgers vs Michigan - Football",
+    "description": "Big Ten showdown! Come support the Badgers as they take on Michigan at Camp Randall Stadium.",
+    "start_time": "2025-11-27T02:43:27.802Z",
+    "end_time": "2025-11-27T05:43:27.802Z",
+    "category": "sports",
+    "location": {
+      "name": "Camp Randall Stadium",
+      "address": "1440 Monroe St, Madison, WI 53711",
+      "lat": 43.0701,
+      "lng": -89.4124
+    },
+    "source_url": "https://uwbadgers.com/"
+  },
+  {
+    "id": "evt_1763606607803_sq5vxho7w",
+    "title": "Women's Basketball: Badgers vs Iowa",
+    "description": "Watch the Badgers women's basketball team compete in this exciting Big Ten matchup.",
+    "start_time": "2025-11-26T02:43:27.802Z",
+    "end_time": "2025-11-26T04:43:27.802Z",
+    "category": "sports",
+    "location": {
+      "name": "Kohl Center",
+      "address": "601 W Dayton St, Madison, WI 53715",
+      "lat": 43.0706,
+      "lng": -89.4001
+    },
+    "source_url": "https://uwbadgers.com/"
+  }
+]

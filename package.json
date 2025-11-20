@@ -1,0 +1,29 @@
+{
+  "name": "uw-madison-events-map",
+  "version": "1.0.0",
+  "description": "UW-Madison Interactive Campus Events Map",
+  "scripts": {
+    "dev": "npm run dev --prefix backend & npm run dev --prefix frontend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "build": "npm run build --prefix frontend && npm run build --prefix backend",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MathomJohnson/Claude-Hacks.git"
+  },
+  "keywords": [
+    "uw-madison",
+    "events",
+    "map",
+    "leaflet",
+    "claude-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MathomJohnson/Claude-Hacks/issues"
+  },
+  "homepage": "https://github.com/MathomJohnson/Claude-Hacks#readme"
+}
